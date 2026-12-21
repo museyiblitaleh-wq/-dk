@@ -1,0 +1,127 @@
+{
+  "file": "saat.html",
+  "title": "Porsche saat",
+  "type": "web",
+  "general": {
+    "properties": {
+      "saatreng": {
+        "order": 1,
+        "text": "Saatın rəngi",
+        "type": "color",
+        "value": "0.102 0.639 0.878"
+      },
+      "masinx": {
+        "order": 7,
+        "text": "Maşın: sağa-sola",
+        "type": "slider",
+        "min": 0,
+        "max": 100,
+        "value": 50
+      },
+      "masiny": {
+        "order": 8,
+        "text": "Maşın: yuxarı-aşağı",
+        "type": "slider",
+        "min": 0,
+        "max": 100,
+        "value": 58
+      },
+      "masinreng": {
+        "order": 9,
+        "text": "Maşının rəngi",
+        "type": "slider",
+        "min": 0,
+        "max": 360,
+        "value": 0
+      },
+      "srift": {
+        "order": 5,
+        "text": "Saatın şrifti",
+        "type": "combo",
+        "value": "SaatSrift",
+        "options": [
+          {
+            "label": "Exo 2",
+            "value": "SaatSrift"
+          },
+          {
+            "label": "Orbitron",
+            "value": "Orbitron"
+          },
+          {
+            "label": "Quicksand (yumru)",
+            "value": "Quicksand"
+          },
+          {
+            "label": "Bebas Neue (hündür)",
+            "value": "Bebas"
+          }
+        ]
+      },
+      "tema": {
+        "text": "Tema",
+        "type": "combo",
+        "value": "avto",
+        "options": [
+          {
+            "label": "Gündüz",
+            "value": "gunduz"
+          },
+          {
+            "label": "Gecə",
+            "value": "gece"
+          },
+          {
+            "label": "Avtomatik",
+            "value": "avto"
+          }
+        ],
+        "order": 0
+      },
+      "saatolcu": {
+        "text": "Saatın ölçüsü",
+        "type": "slider",
+        "min": 12,
+        "max": 30,
+        "value": 21,
+        "order": 2
+      },
+      "saaty": {
+        "text": "Saatın yuxarı-aşağı mövqeyi",
+        "type": "slider",
+        "min": 20,
+        "max": 70,
+        "value": 38,
+        "order": 3
+      },
+      "saatseffaf": {
+        "text": "Saatın şəffaflığı (100 = tam görünür)",
+        "type": "slider",
+        "min": 10,
+        "max": 100,
+        "value": 100,
+        "order": 4
+      },
+      "tarixgoster": {
+        "text": "Tarixi göstər",
+        "type": "bool",
+        "value": true,
+        "order": 6
+      },
+      "parallax": {
+        "text": "Parallax gücü",
+        "type": "slider",
+        "min": 0,
+        "max": 100,
+        "value": 30,
+        "order": 11
+      },
+      "eks": {
+        "text": "Döşəmə əksi",
+        "type": "bool",
+        "value": true,
+        "order": 10
+      }
+    }
+  }
+}
