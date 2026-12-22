@@ -11,7 +11,7 @@
         "value": "0.102 0.639 0.878"
       },
       "masinx": {
-        "order": 7,
+        "order": 11,
         "text": "Maşın: sağa-sola",
         "type": "slider",
         "min": 0,
@@ -19,23 +19,15 @@
         "value": 50
       },
       "masiny": {
-        "order": 8,
+        "order": 12,
         "text": "Maşın: yuxarı-aşağı",
         "type": "slider",
         "min": 0,
         "max": 100,
         "value": 58
       },
-      "masinreng": {
-        "order": 9,
-        "text": "Maşının rəngi",
-        "type": "slider",
-        "min": 0,
-        "max": 360,
-        "value": 0
-      },
       "srift": {
-        "order": 5,
+        "order": 2,
         "text": "Saatın şrifti",
         "type": "combo",
         "value": "SaatSrift",
@@ -55,6 +47,46 @@
           {
             "label": "Bebas Neue (hündür)",
             "value": "Bebas"
+          },
+          {
+            "label": "Rajdhani",
+            "value": "Rajdhani"
+          },
+          {
+            "label": "Oxanium",
+            "value": "Oxanium"
+          },
+          {
+            "label": "Audiowide",
+            "value": "Audiowide"
+          },
+          {
+            "label": "Chakra Petch",
+            "value": "Chakra Petch"
+          },
+          {
+            "label": "Teko",
+            "value": "Teko"
+          },
+          {
+            "label": "Michroma",
+            "value": "Michroma"
+          },
+          {
+            "label": "Space Grotesk",
+            "value": "Space Grotesk"
+          },
+          {
+            "label": "Syncopate",
+            "value": "Syncopate"
+          },
+          {
+            "label": "Syne",
+            "value": "Syne"
+          },
+          {
+            "label": "Unbounded",
+            "value": "Unbounded"
           }
         ]
       },
@@ -84,7 +116,7 @@
         "min": 12,
         "max": 30,
         "value": 21,
-        "order": 2
+        "order": 3
       },
       "saaty": {
         "text": "Saatın yuxarı-aşağı mövqeyi",
@@ -92,7 +124,7 @@
         "min": 20,
         "max": 70,
         "value": 38,
-        "order": 3
+        "order": 5
       },
       "saatseffaf": {
         "text": "Saatın şəffaflığı (100 = tam görünür)",
@@ -100,13 +132,13 @@
         "min": 10,
         "max": 100,
         "value": 100,
-        "order": 4
+        "order": 6
       },
       "tarixgoster": {
         "text": "Tarixi göstər",
         "type": "bool",
         "value": true,
-        "order": 6
+        "order": 9
       },
       "parallax": {
         "text": "Parallax gücü",
@@ -114,13 +146,59 @@
         "min": 0,
         "max": 100,
         "value": 30,
-        "order": 11
+        "order": 17
       },
       "eks": {
         "text": "Döşəmə əksi",
         "type": "bool",
         "value": true,
+        "order": 15
+      },
+      "masinolcu": {
+        "text": "Maşının ölçüsü",
+        "type": "slider",
+        "min": 50,
+        "max": 120,
+        "value": 84,
         "order": 10
+      },
+      "saatx": {
+        "text": "Saatın sağa-sola mövqeyi",
+        "type": "slider",
+        "min": 20,
+        "max": 80,
+        "value": 50,
+        "order": 4
+      },
+      "saniyegoster": {
+        "text": "Saniyəni göstər",
+        "type": "bool",
+        "value": false,
+        "order": 7
+      },
+      "noqteyan": {
+        "text": "Nöqtələr yanıb-sönsün",
+        "type": "bool",
+        "value": true,
+        "order": 8
+      },
+      "isiqeffekt": {
+        "text": "Gecə fara və stop işığı",
+        "type": "bool",
+        "value": true,
+        "order": 14
+      },
+      "hissecik": {
+        "text": "Arxa plan hissəcikləri",
+        "type": "bool",
+        "value": true,
+        "order": 16
+      },
+      "masinrengi": {
+        "order": 13,
+        "text": "Maşın və fon rəngi",
+        "type": "color",
+        "value": "0 0.56 0.9"
       }
     }
   }
